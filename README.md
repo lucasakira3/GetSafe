@@ -37,11 +37,11 @@ GetSafe é uma plataforma web colaborativa que conecta pessoas em situação de 
 ## 👥 Créditos
 
 Desenvolvido por
-- Fabrício Alves Magoga - RM565159
-- Pedro Dalmas Batista e Souza - RM562462
-- Lucas Akira Teruya - RM566268
-- João Pedro Benedet - RM565026
-- Alan Carlos Bernardes de Lima - RM563938
+- Fabrício Alves Magoga 
+- Pedro Dalmas Batista e Souza 
+- Lucas Akira Teruya 
+- João Pedro Benedet 
+- Alan Carlos Bernardes de Lima 
 
 Global Solution 1º Semestre - FIAP 2025
 

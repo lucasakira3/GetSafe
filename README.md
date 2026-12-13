@@ -1,48 +1,20 @@
-# 🌐 GetSafe – Rede Comunitária para Emergências Climáticas
+# GetSafe
 
-GetSafe é uma plataforma web colaborativa que conecta pessoas em situação de risco a quem pode ajudar, além de facilitar o contato direto com órgãos responsáveis. Durante desastres naturais como enchentes, chuvas intensas, ondas de calor ou frio extremo, a plataforma propõe construir uma rede solidária digital, capaz de oferecer respostas rápidas e eficazes diante de eventos climáticos severos.
+Rede comunitária para emergências climáticas. Conecta quem está em situação de risco, como enchentes e ondas de calor, a quem pode ajudar. Projeto acadêmico da Global Solution da FIAP, 1º semestre de 2025.
 
-## 🗂️ Estrutura do Projeto
+[Abrir o site](https://getsafe-pi.vercel.app)
 
-- `index.html`: Página inicial da plataforma.
-- `login.html / signup.html`: Páginas de autenticação de usuários.
-- `feed.html`: Feed de atualizações e postagens da comunidade.
-- `map.html`: Página com visualização geográfica e alertas manuais no mapa.
-- `css/`: Arquivos de estilos personalizados.
-- `js/`: Scripts JavaScript para funcionalidades da plataforma.
-- `assets/images/`: Imagens utilizadas no site.
+## Funcionalidades
 
-## ▶️ Como Executar
+- Cadastro e login
+- Mapa com alertas
+- Registro de situações de emergência
+- Feed da comunidade, com opções de seguir e ajudar
 
-1. Faça o download ou clone este repositório.
-2. Abra a pasta `GS1` em seu editor ou navegador.
-3. Inicie pelo arquivo `index.html`.
+## Tecnologias
 
-## ⚙️ Funcionalidades
+HTML, CSS, JavaScript e Bootstrap 5. Para executar, abra o `index.html` no navegador.
 
-- Cadastro e login de usuários.
-- Mapa com visualização de alertas (imagem interativa com pins dinâmicos).
-- Reporte de situações de emergência com preenchimento de dados.
-- Feed de atualizações com postagens da comunidade.
-- Botões de interação: seguir, ajudar, visualizar detalhes.
-- Animações em elementos como cards, sidebars e navegação fluida.
+## Equipe
 
-## 💻 Tecnologias Utilizadas
-
-- HTML5
-- CSS3 (Bootstrap e estilos próprios)
-- JavaScript
-- [Bootstrap 5](https://getbootstrap.com/)
-
-## 👥 Créditos
-
-Desenvolvido por
-- Fabrício Alves Magoga 
-- Pedro Dalmas Batista e Souza 
-- Lucas Akira Teruya 
-- João Pedro Benedet 
-- Alan Carlos Bernardes de Lima 
-
-Global Solution 1º Semestre - FIAP 2025
-
----
+Alan Carlos Bernardes de Lima, Fabrício Alves Magoga, João Vitor Benedet, Lucas Akira Teruya e Pedro Dalmas Batista e Souza.
